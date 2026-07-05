@@ -66,15 +66,6 @@ The model learns the relationship between the month number and sales values, the
 
 ## 📷 Output Preview
 
-Place your generated graph in the project folder as:
-
-```
-sales_prediction.png
-```
-
-Then GitHub will automatically display it using:
-
-```markdown
 ![Sales Prediction](sales_prediction.png)
 ```
 
